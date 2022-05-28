@@ -10,6 +10,21 @@ Unos ejemplos que usan este modelo pueden ser la World Wide Web, el servicio de 
 
 Este modelo tiene como ventaja la centralización que hay en el servidor lo cual hace que la información este disponible para los clientes rápidamente, sin embargo si es cierto que requiere un mantenimiento no solo a nivel de software si no también de hardware para poder cumplir con las demandas del trafico, un ejemplo por lo menos en el cas de Windows es que se requiere una versión especifica para servidores que concentre los esfuerzos en cumplir su tarea como servidor, esto por lo general aumenta los costos a diferencia de modelos P2P donde la información esta alojada en muchos dispositivos a la vez. También es mas vulnerable a ataques ya que la información esta centralizada y si alguien intencionalmente tiene uno o varios servidores como objetivo al atacarlos afectara a los usuarios si es que no hay servidores de respaldo.
 
+
+## PING:
+
+Este verifica la conectividad a otro dispositivo TCP/ip enviando solicitudes ICMP (Internet Control Message Protocol). Despues de hacer esto se muestra que respuesta se obtuvo del ping por eso este es util para hacer pruebas de conexion para verifica la comunicacion entre dispositivos
+
+Si hago la prueba con la ip de dispositivo que este conectado y activo si hay una conexion entre el emisor y receptor el CMD mostrara que los paquetes fueron recibidos y da algunos detalles sobre los tiempos para asi reconocer o descartar errores
+
+![image](https://user-images.githubusercontent.com/78616272/157937577-364c4479-d285-46d6-954c-70b749aa963a.png)
+
+En caso de fallos puede reportar perdida de paquetes o no reconocer del todo la ip a la que se le haga ping si ve que no existe.
+
+Si ponemos el comando ping y un parametro no valido nos dara que opciones tenemos y sus funciones
+
+![image](https://user-images.githubusercontent.com/78616272/157941018-f7ac2b27-25a7-4f88-8cdf-b519b8f3a62f.png)
+
  
 
 
