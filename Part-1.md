@@ -30,6 +30,10 @@ Si ponemos el comando ping y un parametro no valido nos dara que opciones tenemo
 
 b)Elabore  una  breve  descripción  de  la  funcionalidad  y  utilidad  de  socket  TCP  y  UDP.  
 
+
+
+# Socket  TCP  y  UDP
+
 A la hora de comunicar dos host por medio de las correspondientes IP es necesario un socket TCP o UDP. La comunicacion va por medio de la capa de transporte al tener una comunicacion de puero a puerto.
 
 Un socket sirve para que estos intercabien informacion en la red local o internet, el socket se abre y dependiendo de los procesos xse usa el prootocolo TCP o UDP
