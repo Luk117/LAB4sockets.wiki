@@ -30,6 +30,30 @@ Si ponemos el comando ping y un parametro no valido nos dara que opciones tenemo
 
 b)Elabore  una  breve  descripción  de  la  funcionalidad  y  utilidad  de  socket  TCP  y  UDP.  
 
+A la hora de comunicar dos host por medio de las correspondientes IP es necesario un socket TCP o UDP. La comunicacion va por medio de la capa de transporte al tener una comunicacion de puero a puerto.
+
+Un socket sirve para que estos intercabien informacion en la red local o internet, el socket se abre y dependiendo de los procesos xse usa el prootocolo TCP o UDP
+
+El TCP es orientado a la conexion, antes de intercambiar informacion establece una comunicacion garantizando que haya transimision sin errores, este se encarga de reenviar los datos nuevamente en caso de que el receptor no los reciba a tiempo o esten afectados, asegurandose que lleguen en orden.
+
+![image](https://user-images.githubusercontent.com/78616272/170846757-50412071-8368-485a-a63c-23682f67c5a9.png)
+
+El UDP en cambio no se orienta a la conexion previa sino que envia todo directamente. No garantiza la transmision sin errores o el orden correcto aunque normalmente lo hara. Lo que si garantiza es una velocidad mayor al saltarse un paso como el de la conexion previa y tener una parte superior pequeña.
+
+Un socket, independientemente de si usamos el protocolo TCP o el protocolo UDP, viene definido por los siguientes parámetros:
+
+Protocolo de la capa de transporte utilizado: TCP o UDP
+
+Dirección IP de origen: puede ser una IP pública o privada.
+
+Dirección IP de destino: puede ser una IP pública o privada.
+
+Puerto de origen o local: este puerto suele estar entre los puertos 49152 hasta 65535, son los denominados como puertos dinámicos o privados. Pero no tiene por qué ser así, puede utilizar cualquier puerto de origen, por ejemplo, un servidor web que usa el puerto 443 para las conexiones HTTPS usará el puerto de origen 443 para las conexiones.
+
+Puerto de destino o remoto: este puerto puede ser cualquier puerto, es necesario que el otro proceso o host esté escuchando este puerto.
+
+
+![image](https://user-images.githubusercontent.com/78616272/170846827-c6f1a373-9c78-4e6a-a681-939fc1715f16.png)
 
 
 c)Averigüe cómo comunicar dos máquinas virtuales (misma red). 
