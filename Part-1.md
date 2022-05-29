@@ -48,6 +48,8 @@ El TCP es orientado a la conexion, antes de intercambiar informacion establece u
 
 El UDP en cambio no se orienta a la conexion previa sino que envia todo directamente. No garantiza la transmision sin errores o el orden correcto aunque normalmente lo hara. Lo que si garantiza es una velocidad mayor al saltarse un paso como el de la conexion previa y tener una parte superior pequeña.
 
+## Estructura de un Socket
+
 Un socket, independientemente de si usamos el protocolo TCP o el protocolo UDP, viene definido por los siguientes parámetros:
 
 Protocolo de la capa de transporte utilizado: TCP o UDP
