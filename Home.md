@@ -4,7 +4,7 @@ Welcome to the LAB4sockets wiki!
 
 
 
-# Obejetivos
+# Objetivos
 
 * Ahondar en la programación de socket para conexiones TCP y UDP
 
