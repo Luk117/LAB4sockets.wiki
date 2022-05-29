@@ -11,3 +11,6 @@ Welcome to the LAB4sockets wiki!
 * Diseñar y codificar una aplicación Cliente-Servidor Pingutilizando socket UDP
 
 * Sustentar los resultados obtenidos en la prácticaa través de  un video cortoy presentar un informe  de laboratorio en Bitbucket.
+
+
+## Lukas Nieto
