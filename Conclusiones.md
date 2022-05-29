@@ -1,0 +1,5 @@
+Por medio de este ejercicio se aprendió sobre los sockets y la importancia en la transmisión de información en una arquitectura cliente-servidor, también haciendo uso de conocimientos previos ya que si no se tenían en cuenta cosas básicas como que es una LAN íbamos a tener dificultades al nunca poder realizar una conexión.
+
+Una dificultad que encontré es que en mi casa se usan Routers diferentes por lo cual las ip no coinciden en la misma LAN ya que cambian los valores al usar diferentes puntos de acceso a la red. Esto lo tuve en cuenta para realizar la configuración ya que toco movilizar uno de los equipos de lugar para ambos estar conectados al mismo router y evitar conflictos.
+
+Algo por mejorar son las funciones de programación orientadas a este tipo de ejercicios de red ya que se podrían hacer cosas mucho mejores si tuviéramos la capacidad de hacerlas.
