@@ -38,9 +38,13 @@ A la hora de comunicar dos host por medio de las correspondientes IP es necesari
 
 Un socket sirve para que estos intercabien informacion en la red local o internet, el socket se abre y dependiendo de los procesos xse usa el prootocolo TCP o UDP
 
+## TCP
+
 El TCP es orientado a la conexion, antes de intercambiar informacion establece una comunicacion garantizando que haya transimision sin errores, este se encarga de reenviar los datos nuevamente en caso de que el receptor no los reciba a tiempo o esten afectados, asegurandose que lleguen en orden.
 
 ![image](https://user-images.githubusercontent.com/78616272/170846757-50412071-8368-485a-a63c-23682f67c5a9.png)
+
+## UDP
 
 El UDP en cambio no se orienta a la conexion previa sino que envia todo directamente. No garantiza la transmision sin errores o el orden correcto aunque normalmente lo hara. Lo que si garantiza es una velocidad mayor al saltarse un paso como el de la conexion previa y tener una parte superior pequeña.
 
